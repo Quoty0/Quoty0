@@ -1,2 +1,2 @@
-[![Quoty0's github stats](https://github-readme-stats.vercel.app/api?username=Quoty0)](https://github.com/Quoty0)
-[![Quoty0's alt github stats](https://github-readme-stats.vercel.app/api?username=OnixClient-Scripts)](https://github.com/OnixClient-Scripts)
+![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Quoty0&theme=github_dark&animation=stagger)
+![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Quoty0&theme=github_dark&animation=stagger)
